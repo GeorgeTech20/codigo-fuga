@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.vercel/
+.env*
+*.md
+!README.md
+!public/licencias.md
+.claude/

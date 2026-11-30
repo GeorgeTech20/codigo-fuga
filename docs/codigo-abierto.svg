@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="48" viewBox="0 0 260 48" role="img" aria-label="Código abierto, licencia MIT">
+  <rect width="260" height="48" rx="8" fill="#1e1c1d"/>
+  <path d="M26 16l-9 8 9 8M40 16l9 8-9 8M36 14l-6 20" fill="none" stroke="#1fb5a5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="60" y="30" fill="#fff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">CÓDIGO ABIERTO · MIT</text>
+</svg>
